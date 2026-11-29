@@ -15303,7 +15303,399 @@
       "transliteration": "KOPse RYthmo, i aLÍtheia se prolAVnei.",
       "category": "Wisdom",
       "generated_at": "2026-11-28T16:06:54.199114"
+    },
+    {
+      "english": "Which bus goes to the port?",
+      "greek": "Ποιο λεωφορείο πάει στο λιμάνι;",
+      "transliteration": "PIO leoforEO pai sto liMANI?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "How often does this line run?",
+      "greek": "Κάθε πόσο περνάει αυτό το δρομολόγιο;",
+      "transliteration": "KÁthe pOso perNÁei aFTÓ to droMOLOGio?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Is there an evening service tonight?",
+      "greek": "Υπάρχει βραδινό δρομολόγιο απόψε;",
+      "transliteration": "IPÁRxei vraDIno droMOLOGio Ápse?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Does this line go via the airport?",
+      "greek": "Αυτό το δρομολόγιο περνά από το αεροδρόμιο;",
+      "transliteration": "AUto to droMOLOGio perNÁ aPO to aeROðróMio?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Can I get off here?",
+      "greek": "Μπορώ να κατέβω εδώ;",
+      "transliteration": "BOMORO na kaTÉVO eDO?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Which platform is it leaving from?",
+      "greek": "Από ποια αποβάθρα φεύγει;",
+      "transliteration": "aPO poIA aPovÁTHra fÉvgei?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Is there space for luggage?",
+      "greek": "Χωράει βαλίτσα μέσα στο βαγόνι;",
+      "transliteration": "XOrái vaLÍtsa MÉsa sto vaGÓni?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "What payment methods do you accept?",
+      "greek": "Τι τρόπους πληρωμής δέχεστε;",
+      "transliteration": "Ti troPous pliroMIs deCHeste?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Do you have prices for online?",
+      "greek": "Έχετε τις ίδιες τιμές online;",
+      "transliteration": "Echete tiDjes TImes oNlain?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Can I see today's price list?",
+      "greek": "Μπορώ να δω τον σημερινό τιμοκατάλογο;",
+      "transliteration": "BoRo na do ton siMeRiNo tiMokaTaloGo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Is there a discount for sets?",
+      "greek": "Γίνεται έκπτωση όταν πάρω σετ;",
+      "transliteration": "GiNeTai EkPtosi otan pAro set?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Does the price change by color?",
+      "greek": "Αλλάζει η τιμή ανάλογα με το χρώμα;",
+      "transliteration": "ALlazei i TImi aNaloGa me to CHRóma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Are there cheaper options in this range?",
+      "greek": "Υπάρχουν πιο οικονομικές επιλογές εδώ;",
+      "transliteration": "YParCHoun pio oikonoMikes ePiLoGes eDo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Do you offer bundle deals today?",
+      "greek": "Προσφέρετε προσφορές για συνδυασμούς;",
+      "transliteration": "ProSFeReTe prosoForEs ya synDyaASMous?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I ask for help, confidently.",
+      "greek": "Ζητάω βοήθεια, με αυτοπεποίθηση.",
+      "transliteration": "Zitáo voithia, me autopePOITHisi",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I speak up, even with a pause.",
+      "greek": "Μιλάω, έστω κι αν κάνω μια παύση.",
+      "transliteration": "MiLAO, esto ki an káno mia paFSI",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "My effort deserves respect.",
+      "greek": "Η προσπάθειά μου αξίζει σεβασμό.",
+      "transliteration": "I proSVOIthiá mou akSIZe sevASmo",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I choose clarity over perfect grammar.",
+      "greek": "Διαλέγω καθαρότητα, όχι τέλεια γραμματική.",
+      "transliteration": "Dialégo kaTHARótita, óchi TÉLEIA grammatikí",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I remind myself, I belong here.",
+      "greek": "Θυμίζω στον εαυτό μου ότι ανήκω εδώ.",
+      "transliteration": "Thimízo ston eaFTó mou óti aNÍKO eDO",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I make eye contact, slowly.",
+      "greek": "Κάνω οπτική επαφή, αργά.",
+      "transliteration": "Káno opTIKÍ ePAFI, arGA",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I trust my smile to carry me.",
+      "greek": "Εμπιστεύομαι το χαμόγελό μου να με πάει.",
+      "transliteration": "EmPIsteúomai to chaMÓYelo mou na me PAei",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I can feel my nervousness rising.",
+      "greek": "Νιώθω το άγχος μου να ανεβαίνει.",
+      "transliteration": "Niótho to ághos mou na anéviineI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I’m safe, so I can exhale.",
+      "greek": "Είμαι ασφαλής, οπότε μπορώ να εκπνεύσω.",
+      "transliteration": "Eímai asfalís, opóte boró na ekpneýsō.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Something scares me, but I’m here.",
+      "greek": "Κάτι με φοβίζει, αλλά είμαι εδώ.",
+      "transliteration": "Káti me fobízei, alá eímai edṓ.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I need space to think clearly.",
+      "greek": "Θέλω λίγο χώρο για να σκεφτώ καθαρά.",
+      "transliteration": "Thélo lígo chōro gia na skeftó kathará.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I’m holding back tears right now.",
+      "greek": "Κρατάω τα δάκρυά μου αυτή τη στιγμή.",
+      "transliteration": "Krātáō ta dákryá mou aftí ti stigmí.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I feel irritated, so I’ll pause.",
+      "greek": "Νιώθω ερεθισμό, οπότε σταματάω για λίγο.",
+      "transliteration": "Niótho erethismó, opóte stamatáō gia lígo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I’m sensing a need underneath this.",
+      "greek": "Αισθάνομαι μια ανάγκη από κάτω.",
+      "transliteration": "Aisthánomai mia anángi apó káto.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I can act anyway, one step.",
+      "greek": "Μπορώ να δράσω, έστω κι έτσι, ένα βήμα.",
+      "transliteration": "Boró na dráso, ésto ki étsi, ÉNA vHíma.",
+      "category": "Courage",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "My fear can ride in, not drive.",
+      "greek": "Ο φόβος μου μπορεί να μπει, όχι να οδηγεί.",
+      "transliteration": "O fóvos mou borí na mpeí, óchi na odigí.",
+      "category": "Courage",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I’ll tell the truth, gently.",
+      "greek": "Θα πω την αλήθεια, απαλά.",
+      "transliteration": "Tha po tin alítheia, APÁLA.",
+      "category": "Courage",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I trust my instincts, even today.",
+      "greek": "Εμπιστεύομαι τα ένστικτά μου, ακόμα και σήμερα.",
+      "transliteration": "Empisteúomai ta énstikTá mou, akóma kai símera.",
+      "category": "Courage",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I can pause, then choose brave.",
+      "greek": "Μπορώ να κάνω παύση, και μετά να διαλέξω θάρρος.",
+      "transliteration": "Boró na káno paýsi, kai metá na dialéxo THÁRRos.",
+      "category": "Courage",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I’m allowed to start messy.",
+      "greek": "Επιτρέπεται να ξεκινήσω άτσαλα.",
+      "transliteration": "Epitrépetai na xekiníso Átsala.",
+      "category": "Courage",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I will set boundaries, respectfully.",
+      "greek": "Θα βάλω όρια, με σεβασμό.",
+      "transliteration": "Tha válo ÓRIA, me sevasmó.",
+      "category": "Courage",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "What’s the house specialty tonight?",
+      "greek": "Ποια είναι η σπεσιαλιτέ του μαγαζιού απόψε;",
+      "transliteration": "Pia einai i spesialité tou magaziou apopse.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I’d like a recommendation for one.",
+      "greek": "Θα ήθελα μια πρόταση για ένα άτομο.",
+      "transliteration": "Tha íthela mia prótasi gia éna átoomo.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Do you have a kids’ meal?",
+      "greek": "Έχετε παιδικό πιάτο;",
+      "transliteration": "Échete paidikó piáto?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Can I get it with extra sauce?",
+      "greek": "Μπορώ να το πάρω με έξτρα σάλτσα;",
+      "transliteration": "Boró na to páro me éxtra sáltsa.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Could I swap for fries instead?",
+      "greek": "Μπορώ να το αλλάξω με πατάτες τηγανητές;",
+      "transliteration": "Boró na to álláxo me patátes tiganitές?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Is the bread fresh, right now?",
+      "greek": "Το ψωμί είναι φρέσκο τώρα;",
+      "transliteration": "To psomí eínai frésko tóra?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "May I have tap water, please?",
+      "greek": "Μπορώ να πάρω νερό βρύσης, παρακαλώ;",
+      "transliteration": "Boró na páro neró vrýsis, parakaló.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I forgive, and I keep distance.",
+      "greek": "Τους συγχωρώ, αλλά κρατάω απόσταση.",
+      "transliteration": "Tous SYGCHORO, alla KRATAO apoSTASI.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I let it be theirs, not mine.",
+      "greek": "Αυτό είναι δικό τους, όχι δικό μου.",
+      "transliteration": "AFTO einAI diko tOUS, oxI diko MOY.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I forgive in my own time.",
+      "greek": "Συγχωρώ με τον δικό μου ρυθμό.",
+      "transliteration": "SYGCHORO me TON diko MOY RYTHMO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I say, enough, and I move.",
+      "greek": "Λέω, φτάνει, και προχωράω.",
+      "transliteration": "LEO, FTHA NEI, kai proCHORAO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I release the story in my head.",
+      "greek": "Αφήνω την ιστορία στο μυαλό μου.",
+      "transliteration": "AFINO tin ISTO ria sto MYA lo MOY.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I choose mercy without losing awareness.",
+      "greek": "Επιλέγω έλεος, χωρίς να χάνω την επίγνωση.",
+      "transliteration": "EPI LeGO ELEOS, choris na HANO tin ePIgnosi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I forgive, even if it hurts.",
+      "greek": "Συγχωρώ, κι ας πονάει.",
+      "transliteration": "SYGCHORO, ki as PO NAEI.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Unclench, then feel your hands.",
+      "greek": "Ξεσφίγγω, και νιώθω τις παλάμες μου.",
+      "transliteration": "xE-sphI-ngo, kaI nI-o-tho tiS pa-lamEs mou",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Notice the mind wandering, kindly.",
+      "greek": "Παρατηρώ που φεύγει ο νους μου, με καλοσύνη.",
+      "transliteration": "pa-ra-tHro poU fEv-gi o noUs mou, me ka-lo-sY-ni",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I choose one breath, right here.",
+      "greek": "Διαλέγω μία ανάσα, τώρα εδώ.",
+      "transliteration": "dya-lE-go mIa aN-a-sa, tOra e-dO",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Let your gaze rest softly.",
+      "greek": "Αφήνω το βλέμμα μου να ξεκουραστεί.",
+      "transliteration": "a-FH-no to vLE-mma mou na xek-ou-RA-stei",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Feel your chest rise, no rush.",
+      "greek": "Νιώσε την ανάταση στο στήθος, χωρίς βιασύνη.",
+      "transliteration": "ni-Ó-se tiN a-na-tA-si sto stH-oS, xOr-is vi-a-sY-ni",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "What emotion is here, exactly?",
+      "greek": "Ποιο συναίσθημα υπάρχει τώρα, ακριβώς;",
+      "transliteration": "pI-o su-naI-sthI-ma u-par-xi tOra, a-kri-bOs",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "I return to the present moment.",
+      "greek": "Επιστρέφω στο παρόν, ξανά.",
+      "transliteration": "e-pi-stRÉ-fo sto pa-RON, xA-nA",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T16:10:16.190094"
     }
   ],
-  "last_updated": "2026-11-28T16:06:54.199114"
+  "last_updated": "2026-11-29T16:10:16.190094"
 }

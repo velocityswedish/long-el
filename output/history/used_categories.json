@@ -591,7 +591,39 @@
     {
       "category": "Wisdom",
       "date": "2026-11-28"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-11-29"
     }
   ],
-  "last_updated": "2026-11-28T16:06:54.210773"
+  "last_updated": "2026-11-29T16:10:16.204044"
 }
