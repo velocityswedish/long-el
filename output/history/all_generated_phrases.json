@@ -15695,7 +15695,399 @@
       "transliteration": "e-pi-stRÉ-fo sto pa-RON, xA-nA",
       "category": "Mindfulness",
       "generated_at": "2026-11-29T16:10:16.190094"
+    },
+    {
+      "english": "Ask, then really listen, gently",
+      "greek": "Ρώτα πρώτα, και μετά άκου προσεκτικά",
+      "transliteration": "ROH-ta PRO-ta, kai META AKOU pre-se-KTI-ka",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Offer help without making it a test",
+      "greek": "Βοήθησε χωρίς να το κάνεις δοκιμασία",
+      "transliteration": "VOI-THI-se CHOR-is na to KÁ-nis do-ki-ma-SÍ-a",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Slow down, your kindness lands better",
+      "greek": "Κράτα έναν ρυθμό πιο αργό, η καλοσύνη πιάνει",
+      "transliteration": "KRÁ-ta e-NAN rÍT-mo PI-o AR-gó, i ka-LO- si-ni PI-a-NEI",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Use names, it matters in hard days",
+      "greek": "Πες το όνομά του, μετράει στις δύσκολες μέρες",
+      "transliteration": "PES to Ó-no-ma tou, ME-tra-e stis DYS-ko-les MÉ-res",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Let them grieve, no quick fixes",
+      "greek": "Άσε τους να θρηνήσουν, χωρίς βιασύνες",
+      "transliteration": "Á-se tous na THRI-nís-oun, CHO-ris via-SÍ-nes",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "You can be firm and still kind",
+      "greek": "Μπορείς να είσαι σταθερός και ευγενικός",
+      "transliteration": "BO-ρείs na Í-sai STA-the-rós kai ev-ge-NÍ-kos",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Validate, then suggest something simple",
+      "greek": "Αναγνώρισε το, και μετά προτείνε κάτι απλό",
+      "transliteration": "a-na-GNÓ-ri-se to, kai META pro-TÉI-ne KÁ-ti a-PLÓ",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Don’t roast me, I’m tired.",
+      "greek": "Μη με κράζεις, είμαι κουρασμένος.",
+      "transliteration": "Mi me KRÁZEIS, ÍME KOU-RAS-MÉ-NOS.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I’m running on fumes today.",
+      "greek": "Σήμερα είμαι στα τσακίδια.",
+      "transliteration": "SÍ-ME-RA Í- ME STO TA- KÍ- DI-A.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "That’s facts, no cap.",
+      "greek": "Αυτό είναι αλήθεια, χωρίς γαρνιτούρες.",
+      "transliteration": "AFTÓ Í- NE ALÍ- THEI-A, CHO-RÍS GAR-NI-TÚ- RES.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Keep your head up, okay?",
+      "greek": "Κράτα γερά, εντάξει;",
+      "transliteration": "KRÁ- TA GE-RÁ, EN-TÁ-XEI;",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Give me the quick version.",
+      "greek": "Πες μου την άκρη, γρήγορα.",
+      "transliteration": "PÉS MU TIN Á-KRI, GRÍ-GO- RA.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I’m kinda on the edge.",
+      "greek": "Είμαι λίγο στα πρόθυρα.",
+      "transliteration": "Í- ME LÍ- GO STA PRÓ- thy- RA.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Let’s not make this a thing.",
+      "greek": "Μην το κάνουμε θέμα, ρε φίλε.",
+      "transliteration": "Mín to KÁ- NU-ME THÉ-MA, re FI- LE.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "My purpose is to keep promises.",
+      "greek": "Ο σκοπός μου είναι να κρατάω τις υποσχέσεις μου.",
+      "transliteration": "o SKOPOS mou eína na KRÁTAO tis YPÖSEIS mou",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I’m here to be kind, on purpose.",
+      "greek": "Είμαι εδώ για να είμαι ευγενικός, σκόπιμα.",
+      "transliteration": "eÍmai eDÓ gia na eÍmai evYENiKÓS, SKOPiMA",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Today, I choose clarity over chaos.",
+      "greek": "Σήμερα διαλέγω καθαρότητα αντί για χάος.",
+      "transliteration": "sÍmera diALÉGO kathARÓTITA ANtÍ gia CHÁOS",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "My purpose is to finish strong.",
+      "greek": "Ο σκοπός μου είναι να τελειώνω δυνατά.",
+      "transliteration": "o SKOPOS mou eÍnai na teLeiÓNO dUNATÁ",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I do this to build momentum.",
+      "greek": "Το κάνω για να χτίσω ορμή.",
+      "transliteration": "to KÁNO ya na XTÍSO ORMÍ",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I’m focused on one brave conversation.",
+      "greek": "Εστιάζω σε μία γενναία συζήτηση.",
+      "transliteration": "eSTIÁZO se MÍA GENnaÍA syZÍtisi",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I want to make today count.",
+      "greek": "Θέλω να κάνει η μέρα να μετράει.",
+      "transliteration": "THÉLO na KÁNEI i MÉra na MEtRÁei",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Grab water, then start easy",
+      "greek": "Πάρε νερό, και ξεκίνα χαλαρά.",
+      "transliteration": "PA-re NE-ro, ke kse-ki-na CHA-la-ra.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I keep my knees tracking straight",
+      "greek": "Κρατάω τα γόνατά μου να κοιτάνε μπροστά.",
+      "transliteration": "KRAt-o ta GÓ-na-ta mou na KO-i-ta-ne BRO-sta.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "No ego, just smooth movement",
+      "greek": "Χωρίς εγωισμό, μόνο ομαλή κίνηση.",
+      "transliteration": "CHÓ-ris e-go-IS-MÓ, MO-no o-ma-li KÍ-ne-se.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I train my breathing, not my panic",
+      "greek": "Εκπαιδεύω την αναπνοή μου, όχι τον πανικό.",
+      "transliteration": "ek-pei-DEV-o ti a-naPNO-i mou, ó-chi ton pa-NI-ko.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I slow down to feel my core",
+      "greek": "Σταματάω για μια στιγμή, νιώθω τον κορμό.",
+      "transliteration": "STA-ma-ta-o ya MI-a STi-gmi, NI-o-tho ton kormÓ.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Form checks every rep, always",
+      "greek": "Κάνω έλεγχο φόρμας σε κάθε επανάληψη.",
+      "transliteration": "KA-no el-EG-cho FÓR-mas se KÁ-the e-pa-NA-li-psi.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "When I wobble, I reset",
+      "greek": "Αν μου βγει αστάθεια, ξαναρχίζω.",
+      "transliteration": "AN mou VGE-i a-STÁ-the-ia, KSA-naRCHí-zo.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Can I pay with my phone",
+      "greek": "Μπορώ να πληρώσω με το κινητό μου;",
+      "transliteration": "Boró na pliróso me to kinitó mou?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I need a cash advance",
+      "greek": "Θέλω προκαταβολή μετρητών από την κάρτα.",
+      "transliteration": "Thélo prokatabolí metrhtón apó tin kárta.",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Where is the ATM inside?",
+      "greek": "Πού είναι το ΑΤΜ μέσα στο κατάστημα;",
+      "transliteration": "Pú eínai to ATM méσα sto katástima?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "What is the minimum deposit?",
+      "greek": "Ποιο είναι το ελάχιστο ποσό κατάθεσης;",
+      "transliteration": "Poiο eínai to eláchisto posó katáthesis?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I want to deposit coins",
+      "greek": "Θέλω να καταθέσω κέρματα, παρακαλώ.",
+      "transliteration": "Thélo na katathésō kérmata, parakaló.",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Do you accept foreign cards here?",
+      "greek": "Δέχεστε ξένες κάρτες στο ταμείο;",
+      "transliteration": "Décheste xénes kártes sto tameío?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "My PIN is locked, help",
+      "greek": "Ο κωδικός μου μπλοκαρίστηκε, μπορείτε να βοηθήσετε;",
+      "transliteration": "O kodikós mou blo­karíste̱ke, mporeíte na voithísete?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "How about a date this weekend?",
+      "greek": "Τι λες για ένα ραντεβού αυτό το Σαββατοκύριακο;",
+      "transliteration": "Ti les gia ena rantevou afto to Savvatokyriako;",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Meet me somewhere with great dessert.",
+      "greek": "Να βρεθούμε κάπου με τέλειο γλυκό.",
+      "transliteration": "Na vrethoume kapou me teleio glykο.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I want to kiss you soon.",
+      "greek": "Θέλω να σε φιλήσω σύντομα.",
+      "transliteration": "Thelo na se filiso SYNToma.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I’m really enjoying talking to you.",
+      "greek": "Πραγματικά απολαμβάνω που μιλάμε.",
+      "transliteration": "Pragmatika apolamvano pou milame.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Let’s turn this into a real date.",
+      "greek": "Ας το κάνουμε κανονικό ραντεβού.",
+      "transliteration": "As to kanoume kanoniko rantevou.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Your eyes are seriously captivating.",
+      "greek": "Τα μάτια σου είναι πραγματικά μαγνητικά.",
+      "transliteration": "Ta matia sou einai pragmatika MAGNETIKA.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Can I take you out for sushi?",
+      "greek": "Να σε πάω για σούσι;",
+      "transliteration": "Na se pao gia SOUsi;",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I define success, then act.",
+      "greek": "Ορίζω την επιτυχία μου, και πράττω.",
+      "transliteration": "ORIZO tin epitychía mou, kai PRATTŌ.",
+      "category": "Success",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I make progress before I feel ready.",
+      "greek": "Κάνω πρόοδο πριν νιώσω έτοιμος.",
+      "transliteration": "KANO PRODŌ prosin niōso ETOIMOS.",
+      "category": "Success",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I stop comparing, I start building.",
+      "greek": "Σταματάω τη σύγκριση, χτίζω.",
+      "transliteration": "STAMATAŌ ti SYGKRISI, KHTIZŌ.",
+      "category": "Success",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Today I protect my energy wisely.",
+      "greek": "Σήμερα προστατεύω τη δύναμή μου σωστά.",
+      "transliteration": "SIMERA prostAteVŌ ti DYNAMĒ mou SŌSTA.",
+      "category": "Success",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Small courage counts, right now.",
+      "greek": "Μικρό θάρρος μετράει, τώρα.",
+      "transliteration": "MIKRO THARROS METRAEI, TŌRA.",
+      "category": "Success",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I turn uncertainty into a plan.",
+      "greek": "Μετατρέπω την αβεβαιότητα σε πλάνο.",
+      "transliteration": "METATREPO tin aVEVAΙOTHTA se PLANO.",
+      "category": "Success",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I do the step in front of me.",
+      "greek": "Κάνω το βήμα που είναι μπροστά μου.",
+      "transliteration": "KANO to VĒMA pou EINAI BROSTA mou.",
+      "category": "Success",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I keep my word, quietly.",
+      "greek": "Κρατάω τον λόγο μου, ήρεμα.",
+      "transliteration": "KRaTAo ton LOgo mou, IReMA.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Small steps, steady heart, every day.",
+      "greek": "Μικρά βήματα, σταθερή καρδιά, κάθε μέρα.",
+      "transliteration": "MIKRA BIHMaTA, STAtheri KARdiA, kaTHE meRA.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "Not today, not never, just next.",
+      "greek": "Όχι σήμερα, όχι ποτέ, απλώς μετά.",
+      "transliteration": "OHI SImeRA, OHI POte, aPLÓs MEta.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I reset, then I go again.",
+      "greek": "Κάνω επαναφορά, και μετά ξανά.",
+      "transliteration": "KAno epaNAFORa, kai meTA XANa.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I learn the hard way, onward.",
+      "greek": "Μαθαίνω από τα δύσκολα, προχωράω.",
+      "transliteration": "MAthENo aPo ta DYSkoLA, proKHORAo.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I stay with it, even slowly.",
+      "greek": "Μένω σε αυτό, ακόμη κι αργά.",
+      "transliteration": "MEno se auTO, aKOma ki arGA.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I can pause, not quit.",
+      "greek": "Μπορώ να κάνω παύση, όχι να τα παρατήσω.",
+      "transliteration": "BORo na KAno paFSI, oHI na ta paRaTHISO.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-30T20:08:58.727907"
     }
   ],
-  "last_updated": "2026-11-29T16:10:16.190094"
+  "last_updated": "2026-11-30T20:08:58.727907"
 }
