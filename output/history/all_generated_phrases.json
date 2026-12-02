@@ -16087,7 +16087,399 @@
       "transliteration": "BORo na KAno paFSI, oHI na ta paRaTHISO.",
       "category": "Perseverance",
       "generated_at": "2026-11-30T20:08:58.727907"
+    },
+    {
+      "english": "I’m grateful you show up for me.",
+      "greek": "Είμαι ευγνώμων που εμφανίζεσαι για μένα.",
+      "transliteration": "EÍmai evghnómon pou emfanízese gia mèna.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Your friendship is my steady ground.",
+      "greek": "Η φιλία σου είναι το σταθερό μου έδαφος.",
+      "transliteration": "I filía su íne to statheró mou édafos.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I can be myself around you.",
+      "greek": "Μπορώ να είμαι ο εαυτός μου μαζί σου.",
+      "transliteration": "Boró na eínai o eaftós mou mazí su.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Thank you for keeping me laughing.",
+      "greek": "Σε ευχαριστώ που με κρατάς να γελάω.",
+      "transliteration": "Se efkharistó pou me kratás na geláo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Let’s make room for each other.",
+      "greek": "Να βρίσκουμε χώρο ο ένας για τον άλλο.",
+      "transliteration": "Na vrískoume chóro o enas gia ton allo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I trust your heart, not just words.",
+      "greek": "Εμπιστεύομαι την καρδιά σου, όχι μόνο τα λόγια.",
+      "transliteration": "Empisteúomai tin kardiá su, óchi móno ta lógia.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I respect your boundaries, genuinely.",
+      "greek": "Σεβόμαι τα όριά σου, αληθινά.",
+      "transliteration": "Vevómai ta oryá su, alithiná.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I feel my center, then act.",
+      "greek": "Νιώθω το κέντρο μου, μετά ενεργώ.",
+      "transliteration": "Niotho to KENTRo mou, meta energO.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I slow down, my mind follows.",
+      "greek": "Μειώνω τον ρυθμό, το μυαλό ακολουθεί.",
+      "transliteration": "MeionO ton RYthmo, to myALo akolouthEI.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I trust small corrections, not perfection.",
+      "greek": "Εμπιστεύομαι τις μικρές διορθώσεις, όχι την τελειότητα.",
+      "transliteration": "EmpisteuomAI tis MIKRes diORTHOseis, oCHI tin teleiOTHTA.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Shoulders drop, I’m back here.",
+      "greek": "Οι ώμοι πέφτουν, είμαι ξανά εδώ.",
+      "transliteration": "Oi OMoi pEPtoun, eimai KSANa eDω.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "When I shake, I ground my feet.",
+      "greek": "Όταν τρέμω, πατώ γερά με τα πόδια μου.",
+      "transliteration": "OTAN trEMo, PATo GERA me ta PODIA mou.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I keep one steady gaze.",
+      "greek": "Κρατάω μία σταθερή ματιά.",
+      "transliteration": "KRATao MIA staTHERI maTIa.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I breathe out longer than I inhale.",
+      "greek": "Απoβάλλω την ανάσα πιο αργά, πιο μακριά από την εισπνοή.",
+      "transliteration": "ApovALLo tin ANaSA pio ARGa, pio MAKria apo tin eisPNOI.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I need to see a doctor now",
+      "greek": "Χρειάζομαι να δω γιατρό τώρα, παρακαλώ.",
+      "transliteration": "Chreiázomai na dó giatró TÓRA, parakaló.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Is there a pharmacy nearby?",
+      "greek": "Υπάρχει φαρμακείο κοντά εδώ;",
+      "transliteration": "Ypárchei pharmakío KONTA edó?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I need help with my prescription",
+      "greek": "Θέλω βοήθεια με τη συνταγή μου.",
+      "transliteration": "Thélo voítheia me ti SYNtagí mou.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Do you have home delivery?",
+      "greek": "Κάνετε παράδοση στο σπίτι;",
+      "transliteration": "Kánete parádosi sto SPÍTI?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I need an over-the-counter refill",
+      "greek": "Θέλω επανάληψη για ένα μη συνταγογραφούμενο.",
+      "transliteration": "Thélo epanáliψη gia éna mi SYNtagorafoúmeno.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "What are the pharmacy hours today?",
+      "greek": "Ποιες είναι οι ώρες λειτουργίας σήμερα;",
+      "transliteration": "Poiés eínai oi ÓRES leitourgías SÍMERA?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Can you check drug interactions?",
+      "greek": "Μπορείτε να μου πείτε για πιθανές αλληλεπιδράσεις;",
+      "transliteration": "Boríte na mou péte gia pithanés allēlepidrÁSEIS?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Happiness is saying yes to rest",
+      "greek": "Η ευτυχία είναι να λες ναι στην ξεκούραση.",
+      "transliteration": "i efTÜchia iNai na les nE stin ekÜrasis.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I celebrate tiny brave moments",
+      "greek": "Γιορτάζω τις μικρές, γενναίες στιγμές μου.",
+      "transliteration": "yortoZO tis miKRÉs, genNaiEs STiGmEs mu.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "A warm shower resets my day",
+      "greek": "Ένα ζεστό ντους μου ξαναρχίζει την ημέρα.",
+      "transliteration": "Èna zESTO nTUS mu ksanaRChízi tin imÈra.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I forgive myself, then I smile",
+      "greek": "Με συγχωρεί η καρδιά μου, και μετά χαμογελάω.",
+      "transliteration": "me sygCHORei i karDIA mu, ke meTA xamoGElaO.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Good news finds me at last",
+      "greek": "Τα καλά νέα με βρίσκουν, επιτέλους.",
+      "transliteration": "ta KAla nEA me VRískun, ePiTElus.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I drink water, and feel steadier",
+      "greek": "Πίνω νερό, και νιώθω πιο σταθερός.",
+      "transliteration": "PÍno NEro, ke niÓTho pio stAtherós.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I make room for laughter today",
+      "greek": "Κάνω χώρο για γέλιο σήμερα.",
+      "transliteration": "KÁno xÓro ya YÉlio sÍMera.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I chase one spark, not perfection.",
+      "greek": "Κυνηγάω μια σπίθα, όχι την τελειότητα.",
+      "transliteration": "KYNi-gao miA SPITHA, oCHI tin te-leI-O-ta-ta.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I say hello to a fresh page.",
+      "greek": "Λέω γεια σε μια καινούρια σελίδα.",
+      "transliteration": "LE-o gei-a se mi-a kai-NOU-ri-a se-lI-da.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "My hands start before my mind negotiates.",
+      "greek": "Τα χέρια μου ξεκινούν πριν διαπραγματευτεί το μυαλό.",
+      "transliteration": "TA CHE-ri-a mou XE-ki-noun priN di-a-praγ-ma-teU-téi to mya-LO.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I collect thoughts like pebbles in a pocket.",
+      "greek": "Μαζεύω σκέψεις σαν βότσαλα στην τσέπη.",
+      "transliteration": "MA-ΖE-vо ske-PSIS san VOT-sa-la stin tSE-pi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I let one question steer my day.",
+      "greek": "Αφήνω μια ερώτηση να καθοδηγήσει τη μέρα μου.",
+      "transliteration": "AFI-no mi-a e-ro-TA-si-na ka-tho-dI-gi-̱si ti MΕ-ra mou.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I write in the margin, then breathe.",
+      "greek": "Γράφω στο περιθώριο, μετά παίρνω μια ανάσα.",
+      "transliteration": "GRA-FO sto pe-ri-THO-ri-o, me-ta pair-NO mi-a A-NAS-a.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I turn silence into a calm beginning.",
+      "greek": "Μετατρέπω τη σιωπή σε ήρεμη αρχή.",
+      "transliteration": "Me-ta-tré-po ti si-o-PI se I-re-mi ar-CHI.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I soften my shoulders, right now.",
+      "greek": "Μαλακώνω τους ώμους μου, αμέσως τώρα.",
+      "transliteration": "Malakono tous omous mou, AMESOS tora.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I return to what matters most.",
+      "greek": "Επιστρέφω σε αυτό που έχει μεγαλύτερη αξία.",
+      "transliteration": "Epistrefo se afto pou EHEI megalyteri AXIA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I move my body with kindness.",
+      "greek": "Κινώ το σώμα μου με καλοσύνη.",
+      "transliteration": "KinO to soma mou me KALOSYNI.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I let joy be simple today.",
+      "greek": "Αφήνω τη χαρά να είναι απλή σήμερα.",
+      "transliteration": "AFINО ti hara na einai APLI simera.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "One deep breath resets my day.",
+      "greek": "Μια βαθιά ανάσα επαναφέρει τη μέρα μου.",
+      "transliteration": "Mia VATHIA anasa epanapherei ti mera mou.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I choose patience in small moments.",
+      "greek": "Διαλέγω την υπομονή στις μικρές στιγμές.",
+      "transliteration": "Dialego tin ypomonI stis MIKRES stigmes.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I speak like I truly believe myself.",
+      "greek": "Μιλάω σαν να πιστεύω πραγματικά στον εαυτό μου.",
+      "transliteration": "Milao san na PISTEVω pragmatika ston EAVTO mou.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I unclench my jaw, softly.",
+      "greek": "Ξεσφίγγω τη σιαγόνα μου, απαλά.",
+      "transliteration": "kSEsfigo ti siagOna mou, aPAla.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I stop scrolling, and breathe.",
+      "greek": "Σταματάω το σκρολάρισμα, και αναπνέω.",
+      "transliteration": "stAMATAO to skrolARISma, kai anapNEO.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Right now, I’m not in danger.",
+      "greek": "Αυτή τη στιγμή, δεν είμαι σε κίνδυνο.",
+      "transliteration": "aFTI ti stigMI, den eIMai se KINdino.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I let my eyes soften too.",
+      "greek": "Αφήνω και τα μάτια μου να μαλακώσουν.",
+      "transliteration": "aFino kai ta MAtiA mou na malaKOson.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "My pace is allowed to be slow.",
+      "greek": "Ο ρυθμός μου επιτρέπεται να είναι αργός.",
+      "transliteration": "o RITHmos mou ePITREPETAi na eINai ARgos.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I choose kindness toward myself today.",
+      "greek": "Διαλέγω καλοσύνη για τον εαυτό μου σήμερα.",
+      "transliteration": "diaLego kaLOsyni ya ton eaUto mou SIGera.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "I can be both tense and safe.",
+      "greek": "Μπορώ να νιώθω ένταση και να είμαι ασφαλής.",
+      "transliteration": "BOro na niOtho eNTAση kai na eiMAi aSFAliS.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "On Sunday we go for a family meal.",
+      "greek": "Την Κυριακή πάμε για οικογενειακό φαγητό.",
+      "transliteration": "Tin KYRIaki paMe gia oikoGeneiakó phaGOTo.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "We make a wish at the church icon.",
+      "greek": "Κάνουμε μια ευχή μπροστά στην εικόνα.",
+      "transliteration": "KáNoume mi aFCHi broSTA stin iKOna.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "At Epiphany, we watch the cross in water.",
+      "greek": "Τα Θεοφάνεια, κοιτάμε τον Σταυρό στο νερό.",
+      "transliteration": "Ta THEofÁneia, koI táme ton STA vró sto NERó.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "My neighbors share koulouri when they bake.",
+      "greek": "Οι γείτονες μοιράζονται κουλούρι όταν ψήνουν.",
+      "transliteration": "Oi yeÍtoNES moiRáZonTai kouLOUri ótan PSíNoun.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "We tie ribbons on our balcony for spring.",
+      "greek": "Δένουμε κορδέλες στο μπαλκόνι για την άνοιξη.",
+      "transliteration": "THéNoume korDéles sto baLkóni ya tin ÁNIksi.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "We roast chestnuts and eat them outside.",
+      "greek": "Ψήνουμε κάστανα και τα τρώμε έξω.",
+      "transliteration": "PSíNoume KAS tána ke ta TRÓme Éxo.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:16:28.204990"
+    },
+    {
+      "english": "Someone brings homemade jam for guests.",
+      "greek": "Μας φέρνουν σπιτική μαρμελάδα για τους καλεσμένους.",
+      "transliteration": "Mas phérNoun spiTIKí marmeLÁda ya tous kaLESMéNous.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:16:28.204990"
     }
   ],
-  "last_updated": "2026-11-30T20:08:58.727907"
+  "last_updated": "2026-12-02T04:16:28.204990"
 }
