@@ -19615,7 +19615,399 @@
       "transliteration": "EÍmai CHARoúmenos meta tin oloklírosi mias dhouleIÁS.",
       "category": "Joy",
       "generated_at": "2026-12-10T23:57:25.124248"
+    },
+    {
+      "english": "Sounds good to me, honestly.",
+      "greek": "Μου ακούγεται πολύ σωστό, ειλικρινά.",
+      "transliteration": "Mou AKOUGETAI poli SOSTO, eilikriná.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I’m not buying that yet.",
+      "greek": "Δεν το πιστεύω ακόμα, συγγνώμη.",
+      "transliteration": "Den to PISTEVО akoma, sygnómi.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I agree, but the timing’s off.",
+      "greek": "Συμφωνώ, αλλά το timing είναι λάθος.",
+      "transliteration": "SYmfōnō, aLA, to TIMing eínai LATHOS.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Let’s review one more detail.",
+      "greek": "Ας το ξαναδούμε λίγο, πριν κλείσουμε.",
+      "transliteration": "As to ξanadOume LIgo, prin kleísoume.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I think your point is strong.",
+      "greek": "Νομίζω ότι το επιχείρημά σου στέκει.",
+      "transliteration": "NOMÍzo oti to epiCHEÍrima sou STÉkei.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I’m concerned, we might regret it.",
+      "greek": "Με ανησυχεί, μπορεί να το μετανιώσουμε.",
+      "transliteration": "Me anHISYchei, mporéi na to metaniṓsoume.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Actually, I see it differently.",
+      "greek": "Τελικά, το βλέπω αλλιώς.",
+      "transliteration": "TeLIKA, to VLEPO alLΙōs.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Can we reschedule this call?",
+      "greek": "Μπορούμε να το μεταθέσουμε για άλλη ώρα;",
+      "transliteration": "BOROÚME na to METATHÉSOUME gia ÁLLI óra?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I’m trying to reach you now.",
+      "greek": "Προσπαθώ να σε πάρω τώρα.",
+      "transliteration": "PROSPATHÓ na se PÁRO TÓRA",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Sorry, I got the wrong number.",
+      "greek": "Συγγνώμη, πήρα λάθος αριθμό.",
+      "transliteration": "SYGNÓMI, PÍRA LÁTHOS ARITHMÓ",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Please confirm you received this.",
+      "greek": "Παρακαλώ επιβεβαίωσε ότι το έλαβες.",
+      "transliteration": "PARAKALÓ EPIVEVAÍOSE óti to Élaves",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I’ll call in a few minutes.",
+      "greek": "Θα σε πάρω σε λίγα λεπτά.",
+      "transliteration": "THA se PÁRO se LÍGA LEPTÁ",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Can you speak for two minutes?",
+      "greek": "Μπορείς να μιλήσεις για δύο λεπτά;",
+      "transliteration": "BORÍS na MILÍSEIS gia DÝO LEPTÁ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I can’t talk, can you text?",
+      "greek": "Δεν μπορώ να μιλήσω, μπορείς να στείλεις μήνυμα;",
+      "transliteration": "DEN boró na MILÍSO, BORÍS na STEÍLEIS MÍNYMA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Hi, I’m meeting your friends too.",
+      "greek": "Γεια σου, συναντώ κι εγώ τους φίλους σου.",
+      "transliteration": "Geia SOU, synantó kI eGÓ tous FYlous sou.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Excuse me, what’s your recommendation?",
+      "greek": "Συγγνώμη, τι μου προτείνεις εδώ;",
+      "transliteration": "Sygnómi, ti MU proTÉNIS eDÓ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Thanks for inviting me tonight!",
+      "greek": "Ευχαριστώ που με κάλεσες απόψε.",
+      "transliteration": "Efcharistó pOU me KAleses Ápse.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I’m looking for someone named Maria.",
+      "greek": "Ψάχνω κάποιον που λέγεται Μαρία.",
+      "transliteration": "PSÁHno kapjon pOU LÉgetai MARIa.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Do you mind if I sit here?",
+      "greek": "Σε πειράζει να κάτσω εδώ;",
+      "transliteration": "Se peIRÁzei na KÁtso eDÓ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Your smile made my day, really.",
+      "greek": "Το χαμόγελό σου μου έφτιαξε τη μέρα.",
+      "transliteration": "To chamÓyelo SOU mu Éftiaxe ti MÉra.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I’m from abroad, be gentle with me.",
+      "greek": "Είμαι από το εξωτερικό, κάντε μου λίγη χάρη.",
+      "transliteration": "Íme apó to exoterikó, KÁNte mou LÍgi chÁri.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Gorgeous sky, isn't it today?",
+      "greek": "Υπέροχος ουρανός, έτσι δεν είναι;",
+      "transliteration": "YΠEROCHOS ouranos, etsi den einai?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Are we getting any snow up north?",
+      "greek": "Μήπως θα πέσει χιόνι πιο πάνω;",
+      "transliteration": "Mipōs tha pesi chiōni pio pando?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "It’s a bit too hot for me.",
+      "greek": "Είναι λίγο υπερβολικά ζεστό για μένα.",
+      "transliteration": "Einai ligo ypervolika zesto gia mena.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Do you feel that dry heat?",
+      "greek": "Νιώθεις αυτή τη στεγνή ζέστη;",
+      "transliteration": "Niótheis afti ti stegní zésti?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "My car thermometer says it's dropping.",
+      "greek": "Το θερμόμετρο στο αμάξι λέει πως πέφτει.",
+      "transliteration": "To thermómetro sto amáxi leeі pōs pftei.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Shall I close the windows now?",
+      "greek": "Να κλείσω τα παράθυρα τώρα;",
+      "transliteration": "Na kleiso ta parathyra tora?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I smell barbecue somewhere, wow.",
+      "greek": "Μυρίζει κάρβουνο κάπου, αλήθεια.",
+      "transliteration": "Myrízei karvouno kapou, alítheia.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I name the real feeling first.",
+      "greek": "Ονομάζω το πραγματικό συναίσθημα πρώτα.",
+      "transliteration": "O N O M A Z O το pra gma ti ko si n a i s th i ma PR O TA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I set a 10-minute timer and start.",
+      "greek": "Βάζω ένα χρονόμετρο δέκα λεπτά και ξεκινώ.",
+      "transliteration": "VA ZO e na chro n o me tro DE KA LEP TA kai XE KI NA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I move my body before I scroll.",
+      "greek": "Κινούμαι λίγο πριν ανοίξω το κινητό.",
+      "transliteration": "KI N O M A I li go priN a no i ks o to ki n i to.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I choose one habit to protect.",
+      "greek": "Διαλέγω μία συνήθεια να τη φυλάξω.",
+      "transliteration": "DI A LE GO MI A sy N I THI A na ti f i la k so.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I make the hard thing smaller.",
+      "greek": "Κάνω το δύσκολο πιο μικρό.",
+      "transliteration": "KA NO to DYS KO lo pi o mi KRO.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I ask, what would help right now?",
+      "greek": "Ρωτάω, τι θα βοηθήσει τώρα;",
+      "transliteration": "RO TA O, ti tha vo i thi se i TO RA?",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I write it down, then let go.",
+      "greek": "Το γράφω, μετά το αφήνω.",
+      "transliteration": "to GR A FO, ME TA to a f i no.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I make the next choice, not the whole life.",
+      "greek": "Κάνω την επόμενη επιλογή, όχι όλη τη ζωή.",
+      "transliteration": "KANO tin EPOMENI EPI-LOGI, ochi OLI ti ZO-i.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "When I stall, I switch the environment.",
+      "greek": "Όταν κολλάω, αλλάζω περιβάλλον.",
+      "transliteration": "OTAN KOLAAO, ALAZZO PERIBALLO-N.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I celebrate starting, even if slow.",
+      "greek": "Γιορτάζω την αρχή, έστω κι αν είναι αργή.",
+      "transliteration": "YORTAZO tin ARHI, ESTO ki an ine ARGI.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I talk to myself like a coach.",
+      "greek": "Μιλάω στον εαυτό μου σαν προπονητής.",
+      "transliteration": "MI-LAO ston EAFTO MU saN PROPO-NI-tis.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I turn resistance into a gentle plan.",
+      "greek": "Μετατρέπω την αντίσταση σε ήπιο πλάνο.",
+      "transliteration": "METATREPO tin ANTI-sta-si se IPIO PLANO.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I break the task into tiny sprints.",
+      "greek": "Χωρίζω τη δουλειά σε μικρά σπριντς.",
+      "transliteration": "HORIZO ti DOULIA se MI-KRA SPRINTS.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I say yes to effort, then reassess.",
+      "greek": "Λέω ναι στην προσπάθεια, και μετά ξανακοιτάζω.",
+      "transliteration": "LEO nai stin PROS-PHATHEIA, kaI meta XANAKI-TAA-ZO.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I let hope rest in me.",
+      "greek": "Αφήνω την ελπίδα να ξεκουραστεί μέσα μου.",
+      "transliteration": "AFÍno tin elPÍda na xekouRASteí mé sa mou.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Hope, I’m listening, please speak.",
+      "greek": "Ελπίδα, σε ακούω, πες μου τώρα.",
+      "transliteration": "ElPÍda, se AKÚo, pes mou TÓra.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I share my hope, not my panic.",
+      "greek": "Μοιράζομαι την ελπίδα μου, όχι τον πανικό μου.",
+      "transliteration": "MOIráZOMai tin elPÍda mou, óxi ton paNIKÓ mou.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Hope says, call again, you can.",
+      "greek": "Η ελπίδα λέει, πάρε ξανά τηλέφωνο, μπορείς.",
+      "transliteration": "I elPÍda LÉei, PÁRe xaná TEléfoNO, boRÉis.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I keep hope ready for surprises.",
+      "greek": "Κρατάω την ελπίδα έτοιμη για εκπλήξεις.",
+      "transliteration": "KRAtáo tin elPÍda Étoimi ya eKPLÍxeis.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Today, I wait without giving up.",
+      "greek": "Σήμερα, περιμένω χωρίς να τα παρατήσω.",
+      "transliteration": "SÍme ra, peRÍme no xíris na ta paRaTÍso.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Hope makes room for a kind yes.",
+      "greek": "Η ελπίδα αφήνει χώρο για ένα απαλό ναι.",
+      "transliteration": "I elPÍda aFÍnei CHÓro ya Éna aPAlÓ nAI.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Happy holidays, how do you celebrate?",
+      "greek": "Χρόνια πολλά, πώς το γιορτάζετε;",
+      "transliteration": "HRONIA POLLA, pos to giortAZETE?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Do we start with drinks or dinner?",
+      "greek": "Ξεκινάμε με ποτά ή με φαγητό;",
+      "transliteration": "XEKINAME me POTA i me FAGITO?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I brought dessert, can I set it out?",
+      "greek": "Έφερα γλυκό, μπορώ να το βάλω στο τραπέζι;",
+      "transliteration": "EFERA GLYKO, borÓ na to VALO sto TRAPeZI?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "That song is a total throwback.",
+      "greek": "Αυτό το τραγούδι είναι από τα παλιά.",
+      "transliteration": "AFTÓ to TRAGOÚDI eínai apÓ ta PAliA.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Let’s make room for everyone to sit.",
+      "greek": "Να κάνουμε χώρο να καθίσει όλος ο κόσμος.",
+      "transliteration": "NA KANOUME XORO na KAthisEI olos o KOSMOS.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "I can smell the cake already, wow!",
+      "greek": "Μυρίζει ήδη το κέικ, τι ωραία!",
+      "transliteration": "MYRIZei iĐI to KEIK, ti ORAIA!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T00:23:04.219863"
+    },
+    {
+      "english": "Who’s ready for games and prizes?",
+      "greek": "Ποιος είναι έτοιμος για παιχνίδια και βραβεία;",
+      "transliteration": "POIOS eínai ETOIMOS gia PAINchIDIA kai VRAveIA?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T00:23:04.219863"
     }
   ],
-  "last_updated": "2026-12-10T23:57:25.124248"
+  "last_updated": "2026-12-12T00:23:04.219863"
 }
