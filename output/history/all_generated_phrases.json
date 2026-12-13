@@ -20399,7 +20399,399 @@
       "transliteration": "SinCHO-ro, ke pro-stA-tevo tin e-NER-gi-a mou.",
       "category": "Forgiveness",
       "generated_at": "2026-12-12T23:01:48.794930"
+    },
+    {
+      "english": "Exhale longer, and soften your shoulders.",
+      "greek": "Εκπνέω πιο αργά, μαλακώνω τους ώμους μου.",
+      "transliteration": "ekPNEO pio ARGa, maLAkoNo tous OMous mou",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I slow down before reacting.",
+      "greek": "Μειώνω τον ρυθμό πριν απαντήσω.",
+      "transliteration": "MIEoNω ton RITHmo priN aPANtiSO",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "What does my body want right now?",
+      "greek": "Τι θέλει το σώμα μου αυτή τη στιγμή;",
+      "transliteration": "ti THElei to SOma mou aFTi ti STigmi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I watch the feeling, not the story.",
+      "greek": "Παρατηρώ το συναίσθημα, όχι την ιστορία.",
+      "transliteration": "paRaτηRO to sanaISthima, o CHI tin isToRIA",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Let my eyes rest without forcing.",
+      "greek": "Τα μάτια μου ξεκουράζονται, χωρίς πίεση.",
+      "transliteration": "ta MAthia mou zekouRAZoNtaI, CHOOris PIEshi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I notice space around my thoughts.",
+      "greek": "Παίρνω χώρο ανάμεσα στις σκέψεις.",
+      "transliteration": "PAirno CHOro aNAMESa stis SKeψεις",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Breathe in, and feel the pause after.",
+      "greek": "Εισπνέω, και νιώθω την παύση μετά.",
+      "transliteration": "eISPNEO, kaI NIOtho tin PAfsi meta",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I feel my shoulders tighten, then release.",
+      "greek": "Νιώθω τους ώμους μου να σφίγγουν, και μετά να χαλαρώνουν.",
+      "transliteration": "Niótho tous ómous mou na spíggoun, ke meta na halaróνον.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Something in me says, trust this.",
+      "greek": "Κάτι μέσα μου λέει, εμπιστεύσου το.",
+      "transliteration": "Ká ti méσα mou léei, empiSteú σου το.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "My body wants to move, not talk.",
+      "greek": "Το σώμα μου θέλει κίνηση, όχι συζήτηση.",
+      "transliteration": "To sóma mou thélei kínasē, óxi syzīti̱si.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I notice a surge of anger.",
+      "greek": "Παρατηρώ ένα ξέσπασμα θυμού.",
+      "transliteration": "Paratiró eno xéspasma thimú.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I’m choosing calm over proving a point.",
+      "greek": "Διαλέγω ηρεμία αντί να αποδείξω κάτι.",
+      "transliteration": "Dialégo ieremía antí na apodeíxo káti.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I feel shy, so I go slow.",
+      "greek": "Νιώθω ντροπαλός, και το παίρνω αργά.",
+      "transliteration": "Niótho ntro̱palós, ke to paíno argá.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I’m overwhelmed, but I can cope.",
+      "greek": "Έχω κατακλυστεί, αλλά τα καταφέρνω.",
+      "transliteration": "Éxo kataklysteí, alá ta kataphéreno.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I check my shoes before every session",
+      "greek": "Ελέγχω τα παπούτσια μου πριν από κάθε προπόνηση.",
+      "transliteration": "ELEGCHO ta papoutsia mou prIN apo KATHE proponisi.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Squeeze your shoulder blades, then breathe",
+      "greek": "Σφίξε τις ωμοπλάτες, και μετά ανάπνευσε.",
+      "transliteration": "SFIXE tis omopLATES, ke META anAPNEUSE.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I stop slouching, tall and steady",
+      "greek": "Σταματάω να σκύβω, ψηλά και σταθερά.",
+      "transliteration": "STAMATAO na SKYVΩ, PSILA ke STATHERA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I focus on the exhale, not speed",
+      "greek": "Κρατάω το βλέμμα μου στην εκπνοή, όχι στην ταχύτητα.",
+      "transliteration": "KRATAO to VLEMMA mou stin EKPNOI, OCHI stin tAKHytita.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Let your knees follow your toes",
+      "greek": "Άφησε τα γόνατα να ακολουθούν τα δάχτυλα.",
+      "transliteration": "AFISE ta GOnaTA na AKOLOUTHOUN ta DAKTYLA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I add resistance slowly, one step at a time",
+      "greek": "Αυξάνω την αντίσταση αργά, ένα βήμα τη φορά.",
+      "transliteration": "AVxanΩ tin ANtisTASI arGA, ENA bHIMA ti FORA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Rest your hands, wrists relaxed",
+      "greek": "Ξεκούρασε τα χέρια, χαλαροί οι καρποί.",
+      "transliteration": "XEKouRASE ta CHERIA, XALAROI oi KARPOI.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Can I get a statement today?",
+      "greek": "Μπορώ να πάρω κίνηση λογαριασμού σήμερα;",
+      "transliteration": "BORO na paro kinisi logariasmou SIGHERA?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I think I got charged twice.",
+      "greek": "Νομίζω ότι με χρέωσαν δύο φορές.",
+      "transliteration": "NOMIZO oti me CHREOSAN dyo FORES.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "What is your card replacement fee?",
+      "greek": "Ποιο είναι το κόστος αντικατάστασης κάρτας;",
+      "transliteration": "PIO eINAI to KOSTOS antIkatastasis KARTAS?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "How do I add money to my card?",
+      "greek": "Πώς μπορώ να φορτίσω την κάρτα μου;",
+      "transliteration": "POS BORO na FORTISO tin KARTA mou?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Is there a cash machine that accepts deposits?",
+      "greek": "Υπάρχει ΑΤΜ που δέχεται καταθέσεις;",
+      "transliteration": "IPARHEI ATM pou DECHETAI katHESEIS?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I need a direct debit setup help.",
+      "greek": "Θέλω βοήθεια για πάγια εντολή.",
+      "transliteration": "THELO VOITHIA gia PAGIA entoLI.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Can you tell me my IBAN for free?",
+      "greek": "Μπορείτε να μου δώσετε το IBAN μου δωρεάν;",
+      "transliteration": "BOMPREITE na mou DOSETE to IBAN mou dWREAN?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Thank you for speaking up kindly.",
+      "greek": "Ευχαριστώ που μίλησες με καλοσύνη.",
+      "transliteration": "EfHARISTO pou MILIses me kaLOsyNI.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I’m here, no need to explain.",
+      "greek": "Είμαι εδώ, δεν χρειάζεται να τα εξηγήσεις.",
+      "transliteration": "ÍME eDO, den kriASIta na ta eXIGIisEis.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Let me know what you need.",
+      "greek": "Πες μου τι χρειάζεσαι.",
+      "transliteration": "PES mou ti kriAZeSe.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Your effort matters, truly.",
+      "greek": "Η προσπάθειά σου μετράει, στ’ αλήθεια.",
+      "transliteration": "I proSPATHEIA sou METRAei, st’ aLITHIA.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I can wait, take your time.",
+      "greek": "Μπορώ να περιμένω, πάρε τον χρόνο σου.",
+      "transliteration": "BOro na peRIMENO, PARe ton XROno sou.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I’ll walk you through it gently.",
+      "greek": "Θα σε πάω βήμα βήμα, με γλυκύτητα.",
+      "transliteration": "THA se PAo VIma VIma, me glyKYSYta.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Do you want comfort or solutions?",
+      "greek": "Θες παρηγοριά ή λύσεις;",
+      "transliteration": "THes paRIGoRIA i LYSEIS?",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I take the next step, even shaky.",
+      "greek": "Παίρνω το επόμενο βήμα, κι ας τρέμει λίγο.",
+      "transliteration": "PAIR-no to EPO-meno VΗ-ma, ki as TRÉ-mei li-go.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Small wins count, so I continue.",
+      "greek": "Οι μικρές νίκες μετράνε, οπότε συνεχίζω.",
+      "transliteration": "I miKRÉS NI-kes ME-tra-ne, ó-po-te sy-ne-chí-zo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I show up, then I do the work.",
+      "greek": "Εμφανίζομαι, και μετά κάνω τη δουλειά.",
+      "transliteration": "EM-fa-ni-zó-mai, ke me-ta KÁ-no ti thou-lei-á.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I let progress be messy and real.",
+      "greek": "Αφήνω την πρόοδο να είναι άναρχη και αληθινή.",
+      "transliteration": "A-FÍ-no tin PRÓ-o-do na Í-ne a-NAR-chi ke a-LITH-i-ní.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "When I fall behind, I resume.",
+      "greek": "Όταν με παίρνει πίσω, ξαναρχίζω.",
+      "transliteration": "Ó-tan me PAIR-nei PÍ-so, TSA-naR-CHÍ-zo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I choose effort over escape today.",
+      "greek": "Σήμερα διαλέγω την προσπάθεια, όχι τη φυγή.",
+      "transliteration": "SÍ-me-ra di-LE-go tin pro-SPO-thi-a, ó-chi ti fi-yi.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "One more page, then I stop.",
+      "greek": "Μια ακόμη σελίδα, και μετά σταματάω.",
+      "transliteration": "MIA a-KÓ-mi se-LÍ-da, ke me-ta sta-ma-TÁ-o.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "My purpose is to speak with care.",
+      "greek": "Ο σκοπός μου είναι να μιλάω με φροντίδα.",
+      "transliteration": "o SKOPOS mou EINAI na MIlao me FRON-ti-da",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I do this to learn faster.",
+      "greek": "Το κάνω για να μαθαίνω πιο γρήγορα.",
+      "transliteration": "to KANo gia na MA-thaiNO piO GRi-go-ra",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I’m here to ask, then act.",
+      "greek": "Είμαι εδώ για να ρωτάω και μετά να κάνω.",
+      "transliteration": "eiMAI e-do gia na RO-tao KI me-ta na KAno",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "My purpose is to keep moving forward.",
+      "greek": "Ο σκοπός μου είναι να συνεχίσω να προχωράω.",
+      "transliteration": "o SKOPOS mou EINAI na syNE-i-so na proCHO-RAo",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I want my words to match my actions.",
+      "greek": "Θέλω τα λόγια μου να ταιριάζουν με τις πράξεις.",
+      "transliteration": "THÉ-lo ta LOGIA mou na te-riiA-zoun me tis PRÁ-xeis",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "My purpose is to stay present, not perfect.",
+      "greek": "Ο σκοπός μου είναι να είμαι παρών, όχι τέλειος.",
+      "transliteration": "o SKOPOS mou EINAI na EImai paRÓN, oHI te-LE-ios",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I’m doing this to build steady trust.",
+      "greek": "Το κάνω για να χτίσω σταθερή εμπιστοσύνη.",
+      "transliteration": "to KA-no gia na XTí-so sta-THÉ-ri em-pi-STO-sy-ni",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Are you seeing anyone right now?",
+      "greek": "Βγαίνεις με κάποιον αυτήν την εποχή;",
+      "transliteration": "VGA-nes me ka-poion au-TIΝ tin E-pochi;",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I like your confidence, seriously.",
+      "greek": "Μου αρέσει η αυτοπεποίθησή σου, στα αλήθεια.",
+      "transliteration": "Mu a-RÉ-si i au-to-pe-PÍ-the-sí su, sta a-LÍ-theia.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Can I call you after 8?",
+      "greek": "Μπορώ να σε πάρω τηλέφωνο μετά τις οκτώ;",
+      "transliteration": "BO-ro na se PA-ro te-le-FÓ-no me-TÁ tis ok-TÓ.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Tell me what you’re into lately.",
+      "greek": "Πες μου τι σε τραβάει τελευταία.",
+      "transliteration": "Pes mu ti se tra-VÁ-ei te-leu-TÁ-a.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "Let’s dance a little, just us.",
+      "greek": "Πάμε να χορέψουμε λίγο, μόνο εμείς.",
+      "transliteration": "PÁ-me na ho-RÉ-psou-me LI-go, MÓ-no e-MEÍS.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "I keep thinking about that moment.",
+      "greek": "Συνεχίζω να σκέφτομαι εκείνη τη στιγμή.",
+      "transliteration": "SY-ne-KÍ-zo na SKÉF-to-me eKÉi-ni ti STIG-mi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T22:46:09.681350"
+    },
+    {
+      "english": "What’s your favorite sweet treat?",
+      "greek": "Ποιο γλυκό λατρεύεις;",
+      "transliteration": "PO-i-o GLY-KÓ la-TREU-εις;",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T22:46:09.681350"
     }
   ],
-  "last_updated": "2026-12-12T23:01:48.794930"
+  "last_updated": "2026-12-13T22:46:09.681350"
 }
