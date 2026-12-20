@@ -1263,7 +1263,39 @@
     {
       "category": "Ordering Food & Dining",
       "date": "2026-12-19"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-20"
     }
   ],
-  "last_updated": "2026-12-19T13:04:50.067221"
+  "last_updated": "2026-12-20T13:10:45.933033"
 }
