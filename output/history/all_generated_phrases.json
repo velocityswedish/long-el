@@ -23927,7 +23927,399 @@
       "transliteration": "KOITÁZO ti DIADROMÍ, na mi HÁSO CHRÓNO",
       "category": "Daily Routine",
       "generated_at": "2026-12-20T13:10:45.915454"
+    },
+    {
+      "english": "I grow herbs on my windowsill.",
+      "greek": "Καλλιεργώ βότανα στο περβάζι μου.",
+      "transliteration": "KATH-ler-GO VÓ-ta-na sto PER-vA-zi mou.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I practice yoga in the morning.",
+      "greek": "Κάνω γιόγκα το πρωί.",
+      "transliteration": "KÁ-no YÓ-ga to PRO-i.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I join a weekend language meetup.",
+      "greek": "Πηγαίνω σε μια συνάντηση γλωσσών το Σαββατοκύριακο.",
+      "transliteration": "PIA-ɲo se MI-a si-nÁ-ndi-si glo-SÓN to SAV-va-to-KÝ-ri-a-ko.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I try to solve escape rooms.",
+      "greek": "Προσπαθώ να λύσω παιχνίδια απόδρασης.",
+      "transliteration": "PROS-pa-tho na LÝ-so pai-CHNÍ-di-a a-PÓ-dra-sis.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I play table tennis after dinner.",
+      "greek": "Παίζω πινγκ πονγκ μετά το δείπνο.",
+      "transliteration": "PÁ-zo ping pong MÉ-ta to DÉiP-no.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I watch birds, slowly, with my coffee.",
+      "greek": "Παρατηρώ πουλιά αργά, με τον καφέ μου.",
+      "transliteration": "pa-ra-TI-ro PU-li-a aR-GÁ, me ton ka-FÉ mou.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I learn new recipes from YouTube.",
+      "greek": "Μαθαίνω νέες συνταγές από το YouTube.",
+      "transliteration": "ma-THAI-no NÉ-es SYN-ta-GÉS a-PÓ to You-Tube.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I brainstorm while washing dishes.",
+      "greek": "Μπoρώ να κάνω καταιγισμό ιδεών όσο πλένω πιάτα.",
+      "transliteration": "MporO na kanO katayismO ideOn OSO plenO pIata.",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I make a mood board in five minutes.",
+      "greek": "Φτιάχνω ένα mood board σε πέντε λεπτά, και ξεκινάει η ροή.",
+      "transliteration": "FtiahnO enA mood board se pEnte leptA, kai xekinAe i roì.",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I ask, what’s the tiniest step?",
+      "greek": "Λέω στον εαυτό μου, ποιο είναι το πιο μικρό βήμα;",
+      "transliteration": "LeO ston eautO mou, pio eínai to pio mikrO vEma;",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I switch my schedule for one hour.",
+      "greek": "Αλλάζω το πρόγραμμά μου για μία ώρα, μόνο για δημιουργία.",
+      "transliteration": "AllazO to progrAmmA mou gia mía Ora, mOno gia dhimiourgía.",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I remix a song beat into ideas.",
+      "greek": "Αν μου έρθει, παίρνω ένα ρυθμό από τραγούδι και τον κάνω ιδέες.",
+      "transliteration": "An mou érthei, paírno ena rythmO apO tragOúdi kai ton kAnO idees.",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I write headlines for my own thoughts.",
+      "greek": "Γράφω τίτλους για τις σκέψεις μου, σαν να είναι είδηση.",
+      "transliteration": "GrAfO títlous gia tis skE mou, san na eínai eídise.",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I turn a compliment into a project.",
+      "greek": "Παίρνω ένα κομπλιμέντο που άκουσα, και το κάνω ιδέα για έργο.",
+      "transliteration": "PairnO enA kompliMento pou akoUsa, kai to kAnO ideA gia érgo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I take notes, then I play with them.",
+      "greek": "Κρατάω σημειώσεις, μετά παίζω μαζί τους.",
+      "transliteration": "KRAH-t-ah SHMEI-ō-seis, META PAI-zo MA-zi tous.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I change one word, and the scene shifts.",
+      "greek": "Αλλάζω μία λέξη, και η σκηνή αλλάζει.",
+      "transliteration": "A-LLÁ-zo MIA LE-xi, ke i SKHIN-i A-LLÁ-z ei.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I set a five-minute timer, no pressure.",
+      "greek": "Βάζω ένα χρονόμετρο πέντε λεπτών, χωρίς πίεση.",
+      "transliteration": "VÁ-zo ENA kHRON-ó-me-tro PÉN-te LEPT-ōn, CHOR-is PÍE-si.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I describe the feeling, not the facts.",
+      "greek": "Περιγράφω το συναίσθημα, όχι τα γεγονότα.",
+      "transliteration": "pe-ri-GRÁ-fo to su-NEIS-thi-ma, Ó-chi ta ghe-go-NÓ-ta.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I ask, what’s the smallest next step?",
+      "greek": "Ρωτάω, ποιο είναι το πιο μικρό επόμενο βήμα;",
+      "transliteration": "RO-TA-o, PIO iNAI to PIO mi-KRÓ e-pÓ-me-no VÍ-ma?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I read one page, then write one answer.",
+      "greek": "Διαβάζω μία σελίδα, μετά γράφω μία απάντηση.",
+      "transliteration": "dha-VA-zo MIA se-LÍ-da, META GRÁ-fo MIA a-PÁ-nte-si.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I turn rejection into material, softly.",
+      "greek": "Μετατρέπω την απόρριψη σε υλικό, απαλά.",
+      "transliteration": "me-ta-TRE- po tin a-PÓR-i-psi se u-LI-kó, a-Pa-LÁ.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I stop fighting my wobbles.",
+      "greek": "Σταματάω να παλεύω με την αστάθεια.",
+      "transliteration": "STAMATAO na PAVELO me tin ASTATHEIA.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Let your spine stack tall, gently.",
+      "greek": "Άσε τη σπονδυλική σου στήλη να σταθεί ψηλά, απαλά.",
+      "transliteration": "ASE ti SPONDYLIKÍ sou STÍLI na STAthei PSÍLA, apaLÁ.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Find the quiet center in motion.",
+      "greek": "Βρίσκω το ήσυχο κέντρο, όσο κινούμαι.",
+      "transliteration": "VRISKO to ISYCHO KENTRO, OSO kiNOUmai.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I press my heels, then release.",
+      "greek": "Πιέζω τις φτέρνες και μετά αφήνω.",
+      "transliteration": "PIEZO tis FTÉRNES kai META afÍno.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "My eyes soften, my balance follows.",
+      "greek": "Τα μάτια μαλακώνουν, και η ισορροπία έρχεται.",
+      "transliteration": "TA MÁTIA malAKÓnoun, kai i ISOrrOPÍA ÉrCHETAI.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I feel my breath move side to side.",
+      "greek": "Νιώθω την ανάσα να κινείται από πλευρά σε πλευρά.",
+      "transliteration": "NIOThO tin ANÁsa na kiNÍteai apo PLEVRÁ se PLEVRÁ.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Tiny adjustments, big calm.",
+      "greek": "Μικρές διορθώσεις, μεγάλη ηρεμία.",
+      "transliteration": "MIKRes dIORTHÓseis, MEGÁli iREMÍA.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I trust my inner steadiness",
+      "greek": "Εμπιστεύομαι την εσωτερική μου σταθερότητα",
+      "transliteration": "emPISTEvoMAI tin esoTERiki mou staTHEROTETA",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I speak clearly, even afraid",
+      "greek": "Μιλώ καθαρά, ακόμα κι αν φοβάμαι",
+      "transliteration": "MIlo KATHAra, akóma ki an FOvaMAI",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "One honest boundary changes everything",
+      "greek": "Μια ειλικρινής οριοθέτηση αλλάζει τα πάντα",
+      "transliteration": "MIA eilIKRINis ORIOTHETisi alLAzei ta PANta",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I keep going, one small yes",
+      "greek": "Συνεχίζω, ένα μικρό ναι κάθε φορά",
+      "transliteration": "syNEChiZO, ENA MIKRO NAI KAthe FORA",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I let discomfort pass through",
+      "greek": "Αφήνω τη δυσφορία να περάσει",
+      "transliteration": "aFÍno ti dysFORIA na peRÁsei",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "My effort counts, not my mood",
+      "greek": "Η προσπάθειά μου μετράει, όχι η διάθεσή μου",
+      "transliteration": "i proSPATHEIA mou METRAei, óchi i DIATHEsi mou",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I choose action over spinning",
+      "greek": "Διαλέγω δράση αντί να στροβιλίζομαι",
+      "transliteration": "diaLÉgo DRASI anti na stroviLíZOMAI",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Thanks, I can wait a bit.",
+      "greek": "Ευχαριστώ, μπορώ να περιμένω λίγο.",
+      "transliteration": "efcharistó, bOro na periménō lígo",
+      "category": "Patience",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I’ll pause, you take your time.",
+      "greek": "Θα κάνω μια παύση, πάρε τον χρόνο σου.",
+      "transliteration": "tha káno mia páfsi, páre ton chrónō sou",
+      "category": "Patience",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "We’re okay, take it step by step.",
+      "greek": "Εντάξει, πάμε βήμα-βήμα.",
+      "transliteration": "entáxi, páme víma-víma",
+      "category": "Patience",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Just let me know when ready.",
+      "greek": "Πες μου μόνο πότε θα είσαι έτοιμος.",
+      "transliteration": "pes mou móno póte tha eísai étoimos",
+      "category": "Patience",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "No problem, I’m still here.",
+      "greek": "Κανένα πρόβλημα, είμαι ακόμα εδώ.",
+      "transliteration": "kánena próvlema, eímai akóma edṓ",
+      "category": "Patience",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I can hold the line, go on.",
+      "greek": "Μπορώ να κρατήσω τη γραμμή, συνέχισε.",
+      "transliteration": "borō na kratíso ti grammí, sinéchise",
+      "category": "Patience",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Take your time, I won’t interrupt.",
+      "greek": "Πάρε τον χρόνο σου, δεν θα σε διακόψω.",
+      "transliteration": "páre ton chrónō sou, den tha se diakópsō",
+      "category": "Patience",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Could you share the file with me?",
+      "greek": "Μπορείς να μου στείλεις το αρχείο;",
+      "transliteration": "BO- na MOU stéis-eis to AR-khí-o;",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I can’t log in to the system.",
+      "greek": "Δεν μπορώ να συνδεθώ στο σύστημα.",
+      "transliteration": "DEN -RÓ na syn-dé-thó sto SY-stē-ma.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "What’s the process for submitting expenses?",
+      "greek": "Ποια είναι η διαδικασία για τα έξοδα;",
+      "transliteration": "POi eí-nai i di-ä-di-kAS-ia gia ta Ék-so-da;",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Please email me the final version.",
+      "greek": "Στείλε μου με email την τελική έκδοση.",
+      "transliteration": "STEI-le mou me É-meil tin te-LI-ki Ék-do-si.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Do we have a spare laptop today?",
+      "greek": "Έχουμε σήμερα έναν εφεδρικό φορητό υπολογιστή;",
+      "transliteration": "É-khou-me sī-me-ra é-nan e-fe-drI-kó fo-ritó yp_o-lo-gi-STĒ;",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I need help, the Wi‑Fi is down.",
+      "greek": "Χρειάζομαι βοήθεια, το Wi‑Fi δεν λειτουργεί.",
+      "transliteration": "Khrei-ä-ŽÓ-mai vo-Í-thei-a, to wi-FI den lei-touR-ghē;",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Can you update the spreadsheet for me?",
+      "greek": "Μπορείς να ενημερώσεις το φύλλο εργασίας;",
+      "transliteration": "BO- na en-ē-me-ró-seis to FYL-lo er-ga-SI-as;",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Joy is in my morning tea",
+      "greek": "Η χαρά είναι στο πρωινό μου τσάι.",
+      "transliteration": "I chara einai sto pruinó mou tsái.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I choose joy in tiny choices",
+      "greek": "Διαλέγω χαρά στις μικρές μου επιλογές.",
+      "transliteration": "Dialégo chará stis mikres mou epilogés.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Joy turns chores into a reset",
+      "greek": "Η χαρά κάνει τις δουλειές επανεκκίνηση.",
+      "transliteration": "I chará kánei tis douleiés epanekínisi.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "A deep breath, and joy returns",
+      "greek": "Μια βαθιά ανάσα, και η χαρά επιστρέφει.",
+      "transliteration": "Mia vath anás, kai i chará epistréfei.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Joy shows up when I text back",
+      "greek": "Η χαρά έρχεται όταν απαντάω στα μηνύματα.",
+      "transliteration": "I chará érchetai ótan apantáo sta minímata.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "I feel joy when I unclutter",
+      "greek": "Νιώθω χαρά όταν ξεμπερδεύω τον χώρο μου.",
+      "transliteration": "Noiótho chará ótan xemberdévo ton chóro mou.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T14:55:40.471134"
+    },
+    {
+      "english": "Joy lives in honest compliments",
+      "greek": "Η χαρά ζει στα ειλικρινή κομπλιμέντα.",
+      "transliteration": "I chará ziei sta ilikriní kompliménta.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T14:55:40.471134"
     }
   ],
-  "last_updated": "2026-12-20T13:10:45.915454"
+  "last_updated": "2026-12-22T14:55:40.471134"
 }
