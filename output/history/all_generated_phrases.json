@@ -25887,7 +25887,399 @@
       "transliteration": "THÉlo na eÍmai CHRÍsi̱mos, óchi dyNATÓs.",
       "category": "Purpose",
       "generated_at": "2026-12-26T14:04:40.676395"
+    },
+    {
+      "english": "Do you have fresh breadsticks?",
+      "greek": "Έχετε φρέσκες μπουκίτσες ψωμιού;",
+      "transliteration": "Échete FRÉSKES bou-KÍTSES psomioú?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Could I get it in a bowl?",
+      "greek": "Μπορείτε να μου το βάλετε σε μπολ;",
+      "transliteration": "Boríte na mou to VÁLETE se BOL?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "What comes with this dish?",
+      "greek": "Τι περιλαμβάνει αυτό το πιάτο;",
+      "transliteration": "Ti pe-ri-LAM-VÁ-NI au-tó to PI-á-to?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I’ll have water, sparkling or still.",
+      "greek": "Θα πάρω νερό, ανθρακούχο ή απλό.",
+      "transliteration": "Tha pá-ro NÉ-ro, an-thRA-kú-ho Ó i AP-lo.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Can I add mushrooms to it?",
+      "greek": "Μπορώ να προσθέσω μανιτάρια;",
+      "transliteration": "Boró na pro-sTHÉ-so ma-NI-TÁ-ri-a?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Do you have vegetarian lasagna?",
+      "greek": "Έχετε λαζάνια χωρίς κρέας;",
+      "transliteration": "Échete la-ZÁ-ni-a CHORIS kréas?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "What’s the spiciest option here?",
+      "greek": "Ποια είναι η πιο πικάντικη επιλογή;",
+      "transliteration": "Pio EIN-ai i pio pi-KÁ-Nti-ki e-KO-plí?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Sunlight on my face feels like permission",
+      "greek": "Το φως στον ήλιο στο πρόσωπό μου είναι άδεια",
+      "transliteration": "To FOS ston ilio sto prosopo mou einai ADIA",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I let myself be impressed by life",
+      "greek": "Αφήνομαι να θαυμάζω τη ζωή",
+      "transliteration": "AfiNOMAi na THAUMAZO ti ZOI",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "A deep breath, then I start again",
+      "greek": "Μια βαθιά ανάσα, και ξεκινάω πάλι",
+      "transliteration": "MIA VAThIA aNASSA, ke KSInAOO PLI",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I notice small beauty, right now",
+      "greek": "Παρατηρώ μια μικρή ομορφιά, τώρα",
+      "transliteration": "PaRATIRO mia miKRi OMORfiA, TORA",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "My laughter finds a place in my day",
+      "greek": "Το γέλιο βρίσκει θέση στη μέρα μου",
+      "transliteration": "To YEliO VRI SKEI ZEShI sti MEra mou",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I warm up with a kind thought",
+      "greek": "Ζεσταίνομαι με μια καλή σκέψη",
+      "transliteration": "ZEsTAinoMAi me mia kaLI SKÉpSi",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I say no, and I feel free",
+      "greek": "Λέω όχι, και νιώθω ελεύθερος",
+      "transliteration": "LEO Ochi, ke NIOTho EFleTHEros",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I love you, come home to me.",
+      "greek": "Σ’ αγαπώ, έλα κοντά μου.",
+      "transliteration": "S’ AGAPŌ, eLA KONTA MOU.",
+      "category": "Love",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I stay gentle, even when I’m upset.",
+      "greek": "Μένω ήρεμος και ευγενικός, ακόμα κι όταν θυμώνω.",
+      "transliteration": "MÉNO ÍREMOS KAI EVGENIKÓS, akÓMA KI ÓTAN THIMÓNŌ.",
+      "category": "Love",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Your heart is safe with my listening.",
+      "greek": "Η καρδιά σου είναι ασφαλής με τη δική μου ακρόαση.",
+      "transliteration": "I KARTHI SOU EINAI ASFALËS ME TI DIKÍ MAS AKRÓASH.",
+      "category": "Love",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I choose us, not the argument.",
+      "greek": "Διαλέγω εμάς, όχι τον καβγά.",
+      "transliteration": "DIaLÉGO EMÁS, óCHi TON KAVGÁ.",
+      "category": "Love",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Let’s make room for both truths.",
+      "greek": "Να κάνουμε χώρο για την αλήθεια και των δύο.",
+      "transliteration": "NA KÁNOUME CHÓRO gia TIN ALÍTHEIA kai tōn DÝO.",
+      "category": "Love",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I’ll do my part, no drama.",
+      "greek": "Θα κάνω το δικό μου κομμάτι, χωρίς δράμα.",
+      "transliteration": "THA KÁNO to DIKÓ mou KOMMÁTI, CHORIS DRÁMA.",
+      "category": "Love",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I believe you, even if it’s hard.",
+      "greek": "Σε πιστεύω, ακόμα κι όταν είναι δύσκολο.",
+      "transliteration": "SE PISTÉVO, akÓMA KI ÓTAN EINAI DÝSKOLO.",
+      "category": "Love",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I start now, no permission needed.",
+      "greek": "Αρχίζω τώρα, χωρίς να περιμένω άδεια.",
+      "transliteration": "ar-KHI-zo TO-ra, CHO-ris na pe-ri-ME-no AD-ei-a.",
+      "category": "Success",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I trade perfection for useful progress.",
+      "greek": "Ανταλλάζω την τελειότητα με χρήσιμη πρόοδο.",
+      "transliteration": "an-ta-LLAS-so tin te-lei-OT-a me CHRI-si-mi PRO-o-do.",
+      "category": "Success",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "One honest check, then I act.",
+      "greek": "Ένας ειλικρινής έλεγχος, μετά δράση.",
+      "transliteration": "E-nas ei-li-KRI-nis el-EHKSos, ME-ta DRAS-i.",
+      "category": "Success",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I finish the draft, not the dream.",
+      "greek": "Ολοκληρώνω το σχέδιο, όχι το όνειρο.",
+      "transliteration": "o-lo-kle-ro-no to SXE-di-o, OH-i to O-ni-ro.",
+      "category": "Success",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I use feedback to move faster.",
+      "greek": "Χρησιμοποιώ τα σχόλια για να προχωρώ πιο γρήγορα.",
+      "transliteration": "KHRI-si-mo-poi-o TA SHO- li-a YA na pro-KHO-ro PIo gri-go-ra.",
+      "category": "Success",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I ask for help, and follow through.",
+      "greek": "Ζητάω βοήθεια, και το ολοκληρώνω.",
+      "transliteration": "ZI-ta-o vo-EE-thei-a, ke to o-lo-KLI-ro-no.",
+      "category": "Success",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I make it small enough to begin.",
+      "greek": "Το κάνω αρκετά μικρό για να ξεκινήσω.",
+      "transliteration": "to KA-no a-rke-ta MI-kro YA na kse-ki-NI-so.",
+      "category": "Success",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "What time suits you best?",
+      "greek": "Τι ώρα σε βολεύει καλύτερα;",
+      "transliteration": "Ti se VÖlevi KAliTERA;",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Let s book now, just to be safe.",
+      "greek": "Ας το κλείσουμε τώρα, για κάθε ενδεχόμενο.",
+      "transliteration": "As to KLEISoume TORA, ya KÄTHE ENdEXOMENO.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Do you want a walking route?",
+      "greek": "Θέλεις να πάμε με τα πόδια, ή να το πάρουμε με λεωφορείο;",
+      "transliteration": "THÉleis na PÁme me ta PÓTHIA, i na to PÁroume me leoFORÉio;",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I m thinking of a dinner reservation.",
+      "greek": "Σκέφτομαι να κάνουμε κράτηση για δείπνο.",
+      "transliteration": "SKÉftomai na KANoume KRÁTisi ya DÉipno.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Can we decide the exact neighborhood?",
+      "greek": "Μπορούμε να αποφασίσουμε την ακριβή γειτονιά;",
+      "transliteration": "BOroume na APOFASISoume tin akriví JEitonjá;",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Should we bring umbrellas just in case?",
+      "greek": "Να πάρουμε ομπρέλες, μήπως βρέξει;",
+      "transliteration": "Na PÁroume OBrelES, MÍpos VRÉxei;",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I ll check closures and opening hours.",
+      "greek": "Θα τσεκάρω αν είναι ανοιχτά, και για πόση ώρα.",
+      "transliteration": "THA tseKÁro an Íne ANoichtá, kai ya PÓsi óRA.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I wash my face and moisturize",
+      "greek": "Πλένω το πρόσωπό μου και βάζω ενυδατική",
+      "transliteration": "PLE-NO to PRO-SO-po mou ke VA-zo en-YDA-ti-ki",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I make a to-do list quickly",
+      "greek": "Φτιάχνω μια γρήγορη λίστα δουλειών",
+      "transliteration": "FTIAH-no mi GRÍ-go-ri LI-sta dou-lei-ON",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I drink water first, no excuses",
+      "greek": "Πίνω νερό πρώτα, χωρίς δικαιολογίες",
+      "transliteration": "PÍ-no NE-ro PRÔ-ta, CHORÍS di-kai-o-lo-GÍ-es",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I tidy one small corner",
+      "greek": "Τακτοποιώ μια μικρή γωνιά",
+      "transliteration": "ta-ko-poi-Ó mi MI-kri GON-i-a",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I take out the recycling after breakfast",
+      "greek": "Βγάζω την ανακύκλωση μετά το πρωινό",
+      "transliteration": "VGA-zo tin a-na-KY-klō-si me-ta to pro-I-no",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I grab a bottle for later",
+      "greek": "Παίρνω ένα μπουκάλι για μετά",
+      "transliteration": "PÉR-no e-na BOU-ka-li gia ME-ta",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I open the window for fresh air",
+      "greek": "Ανοίγω το παράθυρο για καθαρό αέρα",
+      "transliteration": "a-NÓ-i-go to pa-RÁ-thy-ro gia ka-tha-RO É-ra",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "We make honey on winter nights.",
+      "greek": "Το χειμώνα φτιάχνουμε σιρόπι με μέλι τα βράδια.",
+      "transliteration": "To CHEIMONA ftiàchnoume SIROpi me MELI ta BRADIA.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "At name days, we bring sweets.",
+      "greek": "Στα γιορτάκια των ονομαστικών, φέρνουμε γλυκά.",
+      "transliteration": "Sta JORtakia ton onomastikon, FERnoume GLYKA.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "We crack eggs for good luck.",
+      "greek": "Τσουγκρίζουμε αυγά για καλή τύχη.",
+      "transliteration": "TSOUNgrizoume AUA gia KAli TYCHI.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "On Kalikantzaros, we sing at night.",
+      "greek": "Τις μέρες των Καλικάντζαρων, τραγουδάμε στο σκοτάδι.",
+      "transliteration": "Tis MERes ton KALikandZARon, traGOUdaME STO skoTADI.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "We set a small bread by the door.",
+      "greek": "Βάζουμε λίγο ψωμί δίπλα στην πόρτα.",
+      "transliteration": "VAzouME LIgo PSOMI DIpla stin PORta.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "At church coffee, we trade gossip kindly.",
+      "greek": "Στο εκκλησιαστικό κέρασμα, μιλάμε και ανταλλάσσουμε νέα.",
+      "transliteration": "Sto ekklisiastiko KErasma, MIlaME ke antaLLASSoume NEA.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "We write wishes on a basil leaf.",
+      "greek": "Γράφουμε τις ευχές μας σε φύλλο βασιλικού.",
+      "transliteration": "GRÁfoume tis EFCHES mas se FYllo basiLIku.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I’m grateful for your steady kindness",
+      "greek": "Σ ευχαριστώ για την σταθερή σου καλοσύνη",
+      "transliteration": "Se efcharistó gia ti statherí su kalo-sýni",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "You choose me, even on hard days",
+      "greek": "Διαλέγεις εμένα, ακόμα και στις δύσκολες μέρες",
+      "transliteration": "Dialégis eména, akóma kai stis dískoles méres",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "No advice, just you is enough",
+      "greek": "Χωρίς συμβουλές, μόνο εσύ φτάνεις",
+      "transliteration": "Chorís symvoúles, móno esý ftánis",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "Let’s check in, no big talk",
+      "greek": "Να κάνουμε ένα τσεκάρισμα, χωρίς μεγάλη κουβέντα",
+      "transliteration": "Na kánoume éna tsekárisma, choris megáli kouvénta",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I trust you to keep my secrets",
+      "greek": "Σου εμπιστεύομαι τα μυστικά μου",
+      "transliteration": "Sou empisteúomai ta mystiká mou",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "I love our messy, real conversations",
+      "greek": "Μου αρέσουν οι ακατάστατες, αληθινές μας κουβέντες",
+      "transliteration": "Mou arésoun oi akatástates, alithinés mas kouvéntes",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T14:22:50.520305"
+    },
+    {
+      "english": "You make me feel seen",
+      "greek": "Με κάνεις να νιώθω ότι με βλέπεις",
+      "transliteration": "Me kánis na niótho oti me vlépis",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T14:22:50.520305"
     }
   ],
-  "last_updated": "2026-12-26T14:04:40.676395"
+  "last_updated": "2026-12-27T14:22:50.520305"
 }
