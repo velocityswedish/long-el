@@ -27063,7 +27063,399 @@
       "transliteration": "tha sou gemIsō to potO, pes mou MONo nai",
       "category": "Celebrations & Parties",
       "generated_at": "2026-12-29T15:44:17.915437"
+    },
+    {
+      "english": "My breathing is getting worse, help now.",
+      "greek": "Η αναπνοή μου χειροτερεύει, βοηθήστε με τώρα.",
+      "transliteration": "I anapnoí mou chiroteúei, voithíste me TÓRA.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I can’t stop vomiting, please call.",
+      "greek": "Δεν μπορώ να σταματήσω να κάνω εμετούς, καλέστε παρακαλώ.",
+      "transliteration": "Den boró na stamatiso na kánō emetous, kaléste parakaló.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I have chest tightness, it hurts.",
+      "greek": "Έχω σφίξιμο στο στήθος, με πονάει.",
+      "transliteration": "Écho sfíximo sto stíthos, me PONÁei.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "My face is drooping, something’s wrong.",
+      "greek": "Το πρόσωπό μου γέρνει, κάτι δεν πάει καλά.",
+      "transliteration": "To prósōpó mou YÉRnei, káti den pái kalá.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I just fainted, I’m not okay.",
+      "greek": "Λιποθύμησα τώρα, δεν είμαι καλά.",
+      "transliteration": "Lipóthymisa TÓRA, den eímai kalá.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I think I swallowed smoke, help.",
+      "greek": "Νομίζω ότι κατάπιωσα καπνό, βοηθήστε.",
+      "transliteration": "Nomízō oti katápiōsa kapnó, voithíste.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I feel numb on one side, help.",
+      "greek": "Νιώθω μούδιασμα στη μία πλευρά, βοηθήστε.",
+      "transliteration": "Nióthō móoudiasma stin MÍA pleyrá, voithíste.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Do you have vegan muffins today?",
+      "greek": "Έχετε vegan μάφινς σήμερα;",
+      "transliteration": "EchEte VEgan MFINs SIMera?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Can I get a latte to go?",
+      "greek": "Μπορώ να πάρω έναν latte για πακέτο;",
+      "transliteration": "BORO NA PARO ENA lATe gia pAKeto?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "What times do you serve breakfast?",
+      "greek": "Τι ώρα σερβίρετε πρωινό;",
+      "transliteration": "Ti ORA servÍrete proINÓ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Is the croissant filled with cream?",
+      "greek": "Το κρουασάν έχει κρέμα μέσα;",
+      "transliteration": "To krouasÁN Echi KRÉma MESA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "What’s your best cheese pie?",
+      "greek": "Ποια είναι η πιο νόστιμη τυρόπιτα;",
+      "transliteration": "POia eINai i pio nÓstimi tiRÓpita?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Can I get a side of jam?",
+      "greek": "Μπορώ να πάρω λίγο μαρμελάδα στο πλάι;",
+      "transliteration": "BORO NA PARO lIgo marmeLÁda sto plAi?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Do you have cold brew coffee?",
+      "greek": "Έχετε cold brew καφέ;",
+      "transliteration": "EchEte cold brew kaFÉ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I can fold the laundry, you relax.",
+      "greek": "Μπορώ να διπλώσω τα ρούχα, να ξεκουραστείς.",
+      "transliteration": "Boro na diplosO ta ROuCHA, na xekouRASteis.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Can you take out the trash?",
+      "greek": "Μπορείς να βγάλεις τα σκουπίδια;",
+      "transliteration": "BORis na Vgaleis ta SKUpiDia?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I’ll start the dishwasher, right now.",
+      "greek": "Θα βάλω το πλυντήριο πιάτων, τώρα.",
+      "transliteration": "THA valO to plinTIRio PIaTON, TORA.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Do we have enough detergent for today?",
+      "greek": "Έχουμε αρκετό απορρυπαντικό για σήμερα;",
+      "transliteration": "Ehoume arKETo apORipaniTIKo ya siMERA?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Please bring the laundry upstairs, thanks.",
+      "greek": "Φέρε τα ρούχα πάνω, σε παρακαλώ.",
+      "transliteration": "FERE ta ROuCHA PANO, se paRaKAlo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I’m making soup, want some too?",
+      "greek": "Φτιάχνω σούπα, θες κι εσύ λίγο;",
+      "transliteration": "FTIAxno SOuPA, thes ki ESI ligo?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "The bathroom floor is wet, careful.",
+      "greek": "Το πάτωμα στο μπάνιο είναι βρεγμένο, πρόσεχε.",
+      "transliteration": "To PAtoMA sto baNIO eiNE vreGMEno, PRoSExe.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Is the sun coming back soon?",
+      "greek": "Μήπως επιστρέφει σύντομα ο ήλιος;",
+      "transliteration": "Mipō epistréfei sýntoma o ilios?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Looks like clouds moving fast.",
+      "greek": "Φαίνεται πως περνάνε γρήγορα τα σύννεφα.",
+      "transliteration": "Fainetai pōs pernán e grí yora ta sí n efa.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "My hands feel chilly, suddenly.",
+      "greek": "Τα χέρια μου νιώθουν κρύο, ξαφνικά.",
+      "transliteration": "Ta chéria mou niōthoun krýo, ksafniká.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Do you hear thunder anywhere?",
+      "greek": "Ακούς πουθενά βροντές;",
+      "transliteration": "Akoús pouthená vro n tés?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "The wind smells fresh and clean.",
+      "greek": "Ο αέρας μυρίζει φρέσκος και καθαρός.",
+      "transliteration": "O aér as mýrizei fré skos kai katharós.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "It feels like late afternoon already.",
+      "greek": "Μου φαίνεται σαν να είναι ήδη αργά το απόγευμα.",
+      "transliteration": "Mou faí netai san na eínai idiá ar gá to apógeuma.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Should we plan something indoors?",
+      "greek": "Να το πάμε για κάτι μέσα, ή θα αντέξει;",
+      "transliteration": "Na to páme gia káti mé sa, i tha an téxei?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I just called, are you free?",
+      "greek": "Μόλις σε πήρα τηλέφωνο, είσαι ελεύθερος;",
+      "transliteration": "MO-LIS se PI-rah te-LE-fo-no, ei-SAI e-lef-ther-OS?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Please text me the address.",
+      "greek": "Στείλε μου μήνυμα με τη διεύθυνση, σε παρακαλώ.",
+      "transliteration": "STEI-le mu MĒ-ni-ma me ti đI-EF-thyn-shi, se pa-ra-KA-lo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I can't talk, but I'll listen.",
+      "greek": "Δεν μπορώ να μιλήσω, αλλά θα ακούω.",
+      "transliteration": "DEN bO-ro na mi-LI-so, AL-la tha a-KOU-o",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Did I leave a clear voicemail?",
+      "greek": "Άφησα καθαρό μήνυμα στη φωνητική;",
+      "transliteration": "Á-fi-sa KA-tha-ro MĒ-ni-ma sti fo-NI-tik-ḗ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Call me when the meeting ends.",
+      "greek": "Πάρε με τηλέφωνο όταν τελειώσει η συνάντηση.",
+      "transliteration": "PÁ-re me te-LE-fo-no ó-tan te-LEI-o- i sy-nÁN-tē-si",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I sent a message with details.",
+      "greek": "Σου έστειλα μήνυμα με όλες τις λεπτομέρειες.",
+      "transliteration": "SU e-STEI-la MĒ-ni-ma me Ó-les tis lep-to-ME-ri-es",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Do you have time for a quick update?",
+      "greek": "Έχεις χρόνο για μια γρήγορη ενημέρωση;",
+      "transliteration": "É- HRÓ-no gia mi-a GRI-gō-ri en-yMÉ-ro-?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I ask, what can I learn here?",
+      "greek": "Ρωτάω, τι μπορώ να μάθω από αυτό;",
+      "transliteration": "RO-tao, ti BO-ro na MA-tho a-po au-to?",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I stop, breathe, and reset my focus.",
+      "greek": "Σταματάω, αναπνέω, και ξαναβρίσκω την εστίασή μου.",
+      "transliteration": "STA-ma-tao, a-naPNE-vo, kai xana-VRI-sko tin es-ti-a-shi mou.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I tell the truth, even gently.",
+      "greek": "Λέω την αλήθεια, ακόμη κι αν είναι ήπια.",
+      "transliteration": "LE-o tin a-LI-e-a, a-kó-mi ki an Í-nai I-pi-a.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I respond with care, not impulse.",
+      "greek": "Απαντάω με φροντίδα, όχι με παρόρμηση.",
+      "transliteration": "A-paNTA-o me frON-ti-da, ó-chi me pa-RÓR-mi-shi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I break big goals into one next step.",
+      "greek": "Χωρίζω τους μεγάλους στόχους σε ένα επόμενο βήμα.",
+      "transliteration": "XO-ri-zo tous me-gá-lous stó-chous se EN-a e-pó-me-no VÍ-ma.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I ask for help before I burn out.",
+      "greek": "Ζητάω βοήθεια πριν εξαντληθώ.",
+      "transliteration": "ZI-tao vo-Í-thei-a priN ex-an-tli-thó.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I tidy my thoughts, not just my room.",
+      "greek": "Τακτοποιώ τις σκέψεις μου, όχι μόνο το δωμάτιο.",
+      "transliteration": "ta-ko-poi-o TIS SKÉ-pses mou, ó-chi MÓ-no to do-MÁ-ti-o.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I want to go to downtown.",
+      "greek": "Θέλω να πάω στο κέντρο.",
+      "transliteration": "ThÉlo na pÁo sto KÉntro.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Is this line going downtown too?",
+      "greek": "Αυτό το δρομολόγιο πάει και προς το κέντρο;",
+      "transliteration": "AftÓ to dromolÓgio paE i kI pros to KÉntro?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Does this route avoid traffic jams?",
+      "greek": "Αποφεύγει αυτός ο δρόμος την κίνηση;",
+      "transliteration": "ApoFÉvgei aftÓs o drÓmos tin kÍnisi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "What time does the first bus leave?",
+      "greek": "Τι ώρα φεύγει το πρώτο λεωφορείο;",
+      "transliteration": "Ti Óra fevGEi to prÓto leOfoREÍo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "How do I know the right stop?",
+      "greek": "Πώς θα ξέρω ότι κατεβαίνω στη σωστή στάση;",
+      "transliteration": "PÓs tha XÉro Óti kaTEvaino sti sōstí stÁsi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Does the driver announce upcoming stops?",
+      "greek": "Ανακοινώνει ο οδηγός τις επόμενες στάσεις;",
+      "transliteration": "AnakoinÓnei o oDIgÓs tis epÓmenes stÁseis?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Can I pay with a mobile app?",
+      "greek": "Γίνεται πληρωμή με εφαρμογή στο κινητό;",
+      "transliteration": "GÍneTai plIroMÍ me efarmogÍ sto kiNITo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Hope, stay with me tonight.",
+      "greek": "Ελπίδα, μείνε μαζί μου απόψε.",
+      "transliteration": "El-PI-da, MEI-ne ma-zi mou AP-otse.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I text hope, not stress.",
+      "greek": "Στέλνω ελπίδα, όχι άγχος.",
+      "transliteration": "STÉ-lo ma el-PÍ-da, ó-chi Á-chos.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I let hope loosen my grip.",
+      "greek": "Αφήνω την ελπίδα να μου χαλαρώσει.",
+      "transliteration": "a-FÍ-no tin el-PÍ-da na mou ha-la-ró-si.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Hope, I hear you under noise.",
+      "greek": "Ελπίδα, σε ακούω μέσα στον θόρυβο.",
+      "transliteration": "El-PI-da, se a-KÚ-o mé-sa ston THÓ-ri-vo.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I choose hope before I speak.",
+      "greek": "Διαλέγω ελπίδα πριν μιλήσω.",
+      "transliteration": "di-a-LÉ-go el-PI-da prin mi-LÍ-so.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "Hope keeps my heart from quitting.",
+      "greek": "Η ελπίδα κρατά την καρδιά μου να μην τα παρατήσει.",
+      "transliteration": "i el-PÍ-da kra-TÁ tin kar-DIÁ mou na min ta pa-ra-TÍ-si.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T15:00:04.695765"
+    },
+    {
+      "english": "I walk on, hope in my pocket.",
+      "greek": "Περπατάω, με την ελπίδα στην τσέπη.",
+      "transliteration": "per-pa-TÁ-o, me tin el-PI-da stin TSÉ-pi.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T15:00:04.695765"
     }
   ],
-  "last_updated": "2026-12-29T15:44:17.915437"
+  "last_updated": "2026-12-30T15:00:04.695765"
 }
